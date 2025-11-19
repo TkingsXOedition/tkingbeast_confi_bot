@@ -24,7 +24,7 @@ from telegram.constants import ParseMode
 # ==========================================
 # ⚙️ CONFIGURATION
 # ==========================================
-BOT_TOKEN = "8526657651:AAFEc8b5kYstkuwM8wYTbKy-IWKWgnNZx_I"
+BOT_TOKEN = "8526657651:AAESMd8eUKymRGh2nowSOdSaAu_dcKXoGSc"
 ADMIN_ID = 7827532625  # Your Admin ID
 SUPPORT_LINK = "https://wa.me/251905243667"
 PRIVACY_POLICY_LINK = "https://read-liard.vercel.app/"
